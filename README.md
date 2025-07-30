@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server implementation for running k6 load tests.
 
+<a href="https://glama.ai/mcp/servers/@QAInsights/k6-mcp-server">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@QAInsights/k6-mcp-server/badge" alt="k6-mcp-server MCP server" />
+</a>
+
 ## ✨ Features
 
 - Simple integration with Model Context Protocol framework
