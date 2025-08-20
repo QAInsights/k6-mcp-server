@@ -1,4 +1,5 @@
 # 🚀 ⚡️ k6-mcp-server
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/QAInsights/k6-mcp-server)](https://archestra.ai/mcp-catalog/qainsights__k6-mcp-server)
 
 A Model Context Protocol (MCP) server implementation for running k6 load tests.
 
